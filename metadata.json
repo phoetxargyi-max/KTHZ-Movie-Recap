@@ -1,0 +1,6 @@
+{
+  "name": "Burmese Movie Recap",
+  "description": "Burmese Movie Recap app, explore cinema highlights in Burmese with Gemini AI commentary, simulated video playback, and watchlist database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
